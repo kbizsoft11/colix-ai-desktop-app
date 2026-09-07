@@ -105,6 +105,8 @@ class ShortcutListener:
     def replace_text(self, character_count):
         """Remove the typed trigger and paste the clipboard into the target app."""
         import platform
+import utils.transport
+import utils.session
         started_at = time.perf_counter()
         print(f"{CYAN}[REPLACE]{RESET} started; deleting {character_count} characters", flush=True)
         for _ in range(max(0, character_count)):
